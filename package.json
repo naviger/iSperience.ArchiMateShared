@@ -1,0 +1,19 @@
+{
+  "name": "archimate-shared",
+  "version": "0.1.0",
+  "description": "Shared data models and utilities for ArchiMateGraph and ArchimateView projects.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist"
+  },
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
